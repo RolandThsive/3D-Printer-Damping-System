@@ -48,13 +48,17 @@ The idea came from the glass itself: when the slabs arrived they kept slipping o
 
 <div align="center">
 
+| The real thing |  |  |
+| :---: | :---: | :---: |
+| <img src="Pictures/Real%20Pictures%20of%20The%20Damping%20System/IMG_20250911_2234519083.jpg" width="260"/> | <img src="Pictures/Real%20Pictures%20of%20The%20Damping%20System/IMG_20250911_2248214082.jpg" width="260"/> | <img src="Pictures/Real%20Pictures%20of%20The%20Damping%20System/IMG_20250911_2248358422.jpg" width="260"/> |
+
 | Damper | Exploded View | Full System |
 | :---: | :---: | :---: |
-| <img src="CAD/GLTF%20Model/Damper%20Assembly/Model%20Viewer%20-%20Damper%20Assembly/Damper_Assembly_Compressed.png" width="260"/> | <img src="CAD/GLTF%20Model/Damper%20Exploded/Model%20Viewer%20-%20Damper%20Exploded/Damper_Exploded_Compressed.png" width="260"/> | <img src="CAD/GLTF%20Model/Full%20System/Model%20Viewer%20-%20Full%20System/Full_System_Compressed.png" width="260"/> |
+| <img src="Pictures/Showcasing/05_Damper.png" width="260"/> | <img src="Pictures/Showcasing/03_Exploded_View.png" width="260"/> | <img src="Pictures/Showcasing/02_Full_System.png" width="260"/> |
 
-| The real thing |
-| :---: |
-| <img src="Pictures/Real%20Pictures%20of%20The%20Damping%20System/IMG_20250911_2234519083.jpg" width="520"/> |
+| Bearing & Springs | Top View | Printed Parts |
+| :---: | :---: | :---: |
+| <img src="Pictures/Showcasing/04_Bearing_And_Springs.png" width="260"/> | <img src="Pictures/Showcasing/06_Top_View.png" width="260"/> | <img src="Pictures/Showcasing/07_Printed_Parts.png" width="260"/> |
 
 *Want to spin these around? The blog post has interactive 3D viewers for each of them.*
 
@@ -67,7 +71,7 @@ The idea came from the glass itself: when the slabs arrived they kept slipping o
 For the full story, interactive 3D models and the video, head to the official blog post:
 [The Damping System](https://ro-h-bots.blogspot.com/2025/09/The-damping-system.html)
 
-Step-by-step print settings and assembly are in [`Documentations/MakerWorld_Description.md`](Documentations/MakerWorld_Description.md).
+Print settings are below, followed by the step-by-step assembly.
 
 > [!NOTE]
 > This is not for someone who just bought their printer. Slow the outer walls (for example to 50 mm/s) on prints where surface finish matters.
@@ -108,6 +112,22 @@ Per damper. Multiply by **three** for the full system.
 
 ---
 
+## Assembly
+
+1. **Spring posts.** Push an M3 × 20 bolt up through each of the four arms of the base. On each bolt, stack an M3 washer, the outer hook of a spring, then a second washer.
+2. **Bearing washers.** Press one washer of the 51108 bearing into the pocket in the centre of the base, and the other into the pocket on the underside of the PETG top plate.
+3. **Inner damper.** Place the TPU inner damper in the centre of the base, inside the washer's bore, and fix it from underneath with the two M2 × 10 bolts.
+4. **Balls.** Grease the ball cage well and lay it on the base washer. Try the washers both ways round and keep the arrangement that slides most freely.
+5. **Top plate.** Fit the four M2 × 8 bolts in the rim of the top plate, and hook the inner end of each spring onto its bolt. Lower the top plate onto the bearing. It should sit centred, with the same pull in all four directions.
+6. **Squish layer.** Press the TPU squish layer over the top plate, textured face up.
+7. **The system.** Lay the bottom glass slab on the desk. Place three dampers on it in a triangle, with two along one long edge and one centred on the opposite side (positions are in `CAD/Step Files/Full System With Glass/`). Lower the top slab onto the squish layers and set the printer on top.
+
+Push the top slab sideways by hand. It should move smoothly and return to centre without clicking or rattling. Then **recalibrate the printer** before printing anything.
+
+<img src="Pictures/Showcasing/03_Exploded_View.png" alt="Exploded view" width="100%"/>
+
+---
+
 ## Repository Structure
 
 ```
@@ -128,9 +148,7 @@ Per damper. Multiply by **three** for the full system.
 │       └── Full System/
 ├── Pictures/
 │   ├── Real Pictures of The Damping System/
-│   └── Showcasing/                       # Renders
-├── Documentations/
-│   └── MakerWorld_Description.md         # Print and assembly guide
+│   └── Showcasing/                       # Header, cover, renders and alt_ renders
 ├── LICENSE
 └── README.md
 ```

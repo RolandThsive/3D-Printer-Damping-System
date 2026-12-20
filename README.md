@@ -3,7 +3,7 @@
 # The Damping System
 ### *A spring-centred sliding damper that stops a fast 3D printer from shaking the desk*
 
-<img src="Pictures/Showcasing/01_Cover.png" alt="The Damping System" width="720"/>
+<img src="Pictures/Showcasing/00_Header.png" alt="The Damping System" width="720"/>
 
 [![Blog](https://img.shields.io/badge/Build%20Guide-ro--h--bots-FF5722?style=for-the-badge&logo=blogger&logoColor=white)](https://ro-h-bots.blogspot.com/2025/09/The-damping-system.html)
 [![YouTube](https://img.shields.io/badge/See%20it%20run-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/shorts/fBm8evngpzk)
@@ -78,14 +78,14 @@ Step-by-step print settings and assembly are in [`Documentations/MakerWorld_Desc
 
 The Bambu Studio project in `CAD/Printables/Bambu 3MF files/` is set up for the **A1 mini** with four plates, one material each. Print it **three times** for the full system.
 
-| Plate | Part | Material | Walls / Infill |
-| :---: | :--- | :--- | :--- |
-| 1 | Base | PLA, white | 4 / 25%, outer walls 50 mm/s |
-| 2 | Squish Layer | TPU 95A, black | 3 / 20% gyroid |
-| 3 | Inner Damper | TPU 95A, black | 3 / 20% gyroid |
-| 4 | Top Plate | PETG, white | 4 / 40%, outer walls 50 mm/s |
+| Plate | Part | Material |
+| :---: | :--- | :--- |
+| 1 | Base | PLA |
+| 2 | Top Plate | PETG |
+| 3 | Inner Damper | TPU 95A |
+| 4 | Squish Layer | TPU 95A |
 
-No supports are needed. Every part is already oriented flat on the bed.
+All plates use 0.20 mm layers, 3 walls and **100% infill**. No supports are needed. Every part is already oriented flat on the bed.
 
 ---
 
@@ -111,23 +111,26 @@ Per damper. Multiply by **three** for the full system.
 ## Repository Structure
 
 ```
-Damping-System/
+3D-Printer-Damping-System/
 ├── CAD/
-│   ├── Printables/                  # STL + STEP files to print
-│   │   └── Bambu 3MF files/         # A1 mini project, 4 plates
+│   ├── Printables/                       # STL + STEP files to print
+│   │   └── Bambu 3MF files/              # A1 mini project, 4 plates
 │   ├── Step Files/
-│   │   ├── Damper Assembly Step File/
-│   │   ├── Full System With Glass/  # 3 dampers between both glass slabs
-│   │   ├── Glass Plates/            # 400×530×12 and 310×460×12
-│   │   ├── Damper Unique Step Files/
-│   │   └── Original Creo Export/
-│   ├── Hardware Reference STLs/     # Bearing, springs, bolts (reference only)
-│   ├── Blender Project/             # Full assembly render scene
-│   └── GLTF Model/                  # Web-ready 3D models + model-viewer pages
+│   │   ├── Damper Assembly Step File/    # One damper, full assembly
+│   │   ├── Damper Unique Step Files/     # Every part, printed and hardware
+│   │   ├── Full System With Glass/       # 3 dampers between both glass slabs
+│   │   └── Glass Plates/                 # 400×530×12 and 310×460×12
+│   ├── Blender Project/
+│   │   └── Full Assembly/                # Render scene
+│   └── GLTF Model/                       # Web-ready 3D models + model-viewer pages
+│       ├── Damper Assembly/
+│       ├── Damper Exploded/
+│       └── Full System/
 ├── Pictures/
 │   ├── Real Pictures of The Damping System/
-│   └── Showcasing/                  # Renders
-├── Documentations/                  # Print and assembly guide
+│   └── Showcasing/                       # Renders
+├── Documentations/
+│   └── MakerWorld_Description.md         # Print and assembly guide
 ├── LICENSE
 └── README.md
 ```
@@ -138,7 +141,7 @@ Damping-System/
 * **Blog:** [ro-h-bots.blogspot.com](https://ro-h-bots.blogspot.com/)
 * **Insta:** [@ro_h_bots](https://www.instagram.com/ro_h_bots)
 * **MakerWorld:** [@RolandThsive](https://makerworld.com/@RolandThsive)
-* **Contact:** EMAIL
+* **Contact:** [rolandthsive@yahoo.com](mailto:rolandthsive@yahoo.com)
 
 ---
 

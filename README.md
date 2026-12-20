@@ -12,9 +12,6 @@
 [![Instagram](https://img.shields.io/badge/@ro__h__bots-Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/ro_h_bots)
 [![MakerWorld](https://img.shields.io/badge/Download%20on-MakerWorld-00AE42?style=for-the-badge&logo=bambulab&logoColor=white)](MAKERWORLD_LINK)
 
-![Creo](https://img.shields.io/badge/CAD-Creo%20Parametric-0B8A3E?style=flat-square)
-![Blender](https://img.shields.io/badge/Renders-Blender-F5792A?style=flat-square&logo=blender&logoColor=white)
-![Bambu Lab](https://img.shields.io/badge/Printed%20on-A1%20mini-00AE42?style=flat-square&logo=bambulab&logoColor=white)
 [![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg?style=flat-square)](http://creativecommons.org/licenses/by-nc-sa/4.0/)
 
 </div>
